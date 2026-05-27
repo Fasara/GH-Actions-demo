@@ -4,6 +4,11 @@ on:
     branches:
       - main
       - dev
+env:
+  MONGODB_DB_NAME: ${{ secrets.MONGODB_DB_NAME }}
+  MONGODB_PASSWORD: ${{ secrets.MONGODB_PASSWORD }}
+  MONGODB_CLUSTER_ADDRESS: ${{ secrets.MONGODB_CLUSTER_ADDRESS }}
+
 jobs:
   test:
     environment: testing
